@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="S#%X@A1jB,weQ$W,tyi/" x="0" y="0"><statement name="HANDLER"><block type="device_print_message" id="Y:J^I{qQ/!asTmAM$;0;"><value name="text"><shadow type="text" id="N9V0lD_s@}U7E.BAz|hp"><field name="TEXT">YAY!</field></shadow></value></block></statement></block><block type="device_button_event" id="^Sr5SM)Xy+TUC7)!,08y" x="0" y="178"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="KLX^n0|aYj8~C%D41s,W"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field></block></statement></block><block type="device_button_event" id="am#$8Oer8R4{op-a`bBR" x="266" y="176"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="cj5X!`GO}~L,_#(hH00I"><field name="LEDS">`
+        # # . . # 
+        # # . # . 
+        . . # . . 
+        # # . # . 
+        # # . . #
+        `</field></block></statement></block><block type="device_button_event" id="*w/@UG=0ypMn_c_UXg:x" x="551" y="179"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_show_leds" id="[/~erEx_{0cfDM(~/K9^"><field name="LEDS">`
+        . . . # # 
+        . . . # # 
+        # # # # # 
+        . . . # # 
+        . . . # #
+        `</field></block></statement></block></xml>
